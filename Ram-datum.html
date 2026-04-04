@@ -1,0 +1,105 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+
+<HEAD>
+
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  <TITLE></TITLE>
+
+   <META NAME="description" CONTENT="">
+   <META NAME="keywords" CONTENT="">
+   <META NAME="author" CONTENT="Slavomír Straka (c) SS">
+
+  <LINK REL="STYLESHEET" HREF="Styl.css" TYPE="text/css" TITLE="">
+
+  <LINK REL="shortcut icon" HREF="favicon.ico">
+ 
+
+<SCRIPT LANGUAGE="JavaScript">
+
+
+<!--
+
+var now = new Date();
+var yr = now.getYear();
+var mName = now.getMonth() + 1;
+var dName = now.getDay() + 1.;
+var dayNr = ((now.getDate()<10) ? "" : "")+ now.getDate();
+
+if (yr < 1900) { yr+=1900; } // NN Fix
+
+if(dName==1) Day = "Nedeľa";
+if(dName==2) Day = "Pondelok";
+if(dName==3) Day = "Utorok";
+if(dName==4) Day = "Streda";
+if(dName==5) Day = "Štvrtok";
+if(dName==6) Day = "Piatok";
+if(dName==7) Day = "Sobota";
+if(mName==1) Month="január";
+if(mName==2) Month="február";
+if(mName==3) Month="marec";
+if(mName==4) Month="apríl";
+if(mName==5) Month="máj";
+if(mName==6) Month="jún";
+if(mName==7) Month="júl";
+if(mName==8) Month="august";
+if(mName==9) Month="september";
+if(mName==10) Month="október";
+if(mName==11) Month="november";
+if(mName==12) Month="december";
+
+document.open();
+document.write("");
+
+//-->
+
+
+
+<!--
+
+function hodiny() 
+{
+ document.all.hodiny.innerHTML = ", " + ukazcas();
+ setTimeout("hodiny()",1000);
+}
+
+function format(hodnota) {
+    if (hodnota<10)
+      return "0"+hodnota;
+    else
+      return hodnota;
+}
+
+function ukazcas()
+{
+  var ted = new Date();
+  var hodiny = ted.getHours();
+  var minuty = ted.getMinutes();
+  var sekundy = ted.getSeconds()
+  var casukaz = "" + format(hodiny)+":"+ format(minuty)+":"+format(sekundy);
+  return (casukaz) 
+}
+
+//-->
+
+
+</SCRIPT>  
+
+</HEAD>
+
+
+
+<BODY onLoad = "hodiny()">
+
+
+  <TABLE CELLSPACING="0" CELLPADDING="0" BORDER="0" ALIGN="right" CLASS="datum">
+    <TR>
+      <TD WIDTH="" HEIGHT=""><SCRIPT>document.write(" " + Day + ", " + dayNr + ". " + Month + " " + yr + " ");</SCRIPT>
+      <TD><DIV ID = hodiny></DIV>
+  </TABLE>
+
+
+</BODY>
+
+</HTML>
