@@ -1,0 +1,80 @@
+﻿  <STYLE <!-- type .nic {}
+      .pozadieHL {background-image: url(Pozadie.gif); background-repeat: repeat-x; background-attachment: scroll;}
+      .hornemenu {background-image: url(Pozadie-hornemenu.gif); background-repeat: no-repeat; font-size: 15px; font-family: "Futura Lt BT", "Arial CE", Helvetica, sans-serif; font-weight: normal; color: #444444;}
+      .datum {font-family: "Arial CE", Helvetica, sans-serif; font-size: 11px; color: #888888; font-weight: bolder;}
+      .lavemenu {font-size: 15px; font-family: "Futura Lt BT", "Arial CE", Helvetica, sans-serif; font-weight: normal; color: #444444;}
+      .pata {margin-left: 12px; margin-top: 12px; margin-right: 12px; background-image: url(Pozadie-pata.gif); background-repeat: no-repeat; font-family: "Arial CE", Helvetica, sans-serif; font-size: 11px; color: white;}
+      .nadpisy {font-family: "Arial CE", Helvetica, sans-serif; font-size: 18px; color: #DC274B; font-weight: bold;}
+      .podnadpisy {font-family: "Arial CE", Helvetica, sans-serif; font-size: 13px; color: #CC9900; font-weight: bold;}
+      .popis {margin-left: px; margin-right: px; font-family: "Arial CE", Helvetica, sans-serif; font-size: 13px; color: #555555; text-align: justify;}
+      .popis-info {margin-left: 25px; margin-right: 25px; font-family: "Arial CE", Helvetica, sans-serif; font-size: 13px; color: #555555; text-align: justify;}
+      .popis-zmlpodmienky {margin-left: 25px; margin-right: 25px; font-family: "Arial CE", Helvetica, sans-serif; font-size: 11px; color: #555555; text-align: justify;}
+      .popis-formular {margin-left: px; margin-right: px; font-family: "Arial CE", Helvetica, sans-serif; font-size: 13px; color: #555555;}
+      .sipkahore {font-family: "Arial CE", Helvetica, sans-serif; font-size: 9px; text-align: right; font-weight: bold;}
+      .zmlpodmienky {margin-left: px; margin-right: px; font-family: "Arial CE", Helvetica, sans-serif; font-size: 11px; color: #555555; text-align: justify;}
+      .ochrudajov {margin-left: px; margin-right: px; font-family: "Arial CE", Helvetica, sans-serif; font-size: 11px; color: #555555; text-align: justify;}
+      .kontakt {text-align: left;}
+      .obrazky-text {font-family: "Arial CE", Helvetica, sans-serif; font-size: 10px; color: #555555; text-align: center;}
+      .pozadie-podmenu {background-image: url(Pozadie-podmenu.gif); background-repeat: no-repeat; background-attachment: fixed;}
+      .ligy-kluby {margin-left: 20px; margin-top: 13px;}
+      .poznavacie-zajazdy {margin-left: 28px; margin-top: 27px;}
+      .skolske-zajazdy {margin-left: 28px; margin-top: 17px;}
+      .pozadie-tab1 {background-color: #222222; color: #F8C300; text-align: center;}
+      .pozadie-tab2 {background-color: #4D4948; color: white; font-weight: bold; text-align: center;}
+      .pozadie-tab3 {background-color: #F8C300; text-align: center;}
+      .pozadie-tab4 {background-color: #DC274B; font-weight: bold; text-align: center;}
+      .pozadie-tab5 {font-size: 15px; color: #DC274B; font-weight: bold; text-align: center;}
+      .pozadie-tab6 {background-color: #CC9900; font-weight: bold; text-align: center;}
+      .pozadie-tab7 {background-color: #FFFF33; text-align: center;}
+      .kod {font-size: 25px; font-family: "Arial CE", Helvetica, sans-serif; color: red; font-weight: bold;}
+      .pozadie-formular {background-image: url(Pozadie-rezervacny-formular.gif); background-repeat: no-repeat; background-attachment: fixed;}
+      .pozadie-button-nadpisy {margin-top: -36px; font-family: "Arial CE", Helvetica, sans-serif; font-size: 18px; font-weight: bold;}
+      .ostatneterminy {background-color: #C2C1C1; color: #555555; font-weight: bold;}
+
+
+
+
+
+
+      .hornemenu-sipka1 {margin-left: 25px;}
+      .hornemenu-sipka2 {margin-left: 82px;}
+      .hornemenu-sipka3 {margin-left: 192px;}
+      .hornemenu-sipka4 {margin-left: 345px;}
+      .hornemenu-sipka5 {margin-left: 495px;}
+      .hornemenu-sipka6 {margin-left: 665px;}
+      .hornemenu-sipka7 {margin-left: 790px;}
+      
+      .lavemenu-sipka1 {margin-top: 6px;}
+      .lavemenu-sipka2 {margin-top: 40px;}
+      .lavemenu-sipka3 {margin-top: 74px;}
+      .lavemenu-sipka4 {margin-top: 108px;}
+      .lavemenu-sipka5 {margin-top: 142px;}
+      .lavemenu-sipka6 {margin-top: 176px;}
+
+
+
+
+
+
+      #obal {margin-left: auto; margin-right: auto; width: 915px; position: relative;}
+      body {margin: 0px;}
+      #popis {position: absolute; width: 700px; top: 524px; left: 215px}
+      #hlavicka {position: absolute; width: 915px; height: 150px; top: 0px; left: 0px}
+      #hornemenu {position: absolute; width: 915px; height: 40px; top: 150px; left: 0px}
+      #hornemenu-sipka {position: absolute; width: 915px; height: 17px; top: 190px; left: 0px}
+      #datum {position: absolute; width: 915px; height: 17px; top: 207px; left: 0px}
+      #lavemenu {position: absolute; width: 200px; top: 224px; left: 15px}
+      #lavemenu-sipka {position: absolute; width: 15px; top: 224px; left: 0px}
+      #podmenu {position: absolute; width: 700px; height: 300px; top: 224px; left: 215px}  
+  
+
+  
+      A {text-decoration: none;}        
+
+      A:link {color: #444444;}
+      A:visited {color: #444444;}
+      A:active {color: #E87A41;}
+      A:hover {color: #DC274B;}
+         
+          -->
+  </STYLE>
