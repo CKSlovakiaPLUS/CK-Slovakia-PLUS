@@ -1,0 +1,5 @@
+﻿User-agent: *
+Disallow:
+
+
+Sitemap: https://www.slovakiaplus.sk/sitemap.xml
